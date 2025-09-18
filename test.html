@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills</title>
+    <style>
+        /* Page styling */
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .skills-section {
+            width: 80%;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 50px;
+            margin-bottom: 50px;
+        }
+
+        .highlight {
+            color: red;
+        }
+
+        .skill {
+            margin-bottom: 30px;
+        }
+
+        .skill p {
+            font-weight: bold;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .progress-bar {
+            background-color: #333;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            height: 15px;
+        }
+
+        .progress-bar .progress {
+            background-color: red;
+            height: 100%;
+            width: 0;
+            transition: width 1s ease;
+        }
+
+        .percentage {
+            position: absolute;
+            right: 10px;
+            top: -25px;
+            font-weight: bold;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="skills-section">
+        <h1><span class="highlight">MY</span> SKILLS</h1>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="progress-bar" data-percentage="100">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="progress-bar" data-percentage="95">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="progress-bar" data-percentage="88">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Cross-Platform Mobile Development</p>
+            <div class="progress-bar" data-percentage="65">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Version Control</p>
+            <div class="progress-bar" data-percentage="80">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Push Notifications</p>
+            <div class="progress-bar" data-percentage="70">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Wait for the page to fully load
+        window.onload = function () {
+            // Get all progress bars
+            const progressBars = document.querySelectorAll('.progress-bar');
+
+            progressBars.forEach(bar => {
+                const target = parseInt(bar.getAttribute('data-percentage')); // Get target percentage
+                const progress = bar.querySelector('.progress'); // Progress fill element
+                const percentageText = bar.querySelector('.percentage'); // Text element
+
+                let count = 0;
+
+                // Animate using setInterval
+                let interval = setInterval(() => {
+                    if (count <= target) {
+                        progress.style.width = count + '%'; // Increase the width
+                        percentageText.textContent = count + '%'; // Update text
+                        count++;
+                    } else {
+                        clearInterval(interval); // Stop when target is reached
+                    }
+                }, 15); // Adjust speed here (smaller = faster)
+            });
+        };
+    </script>
+
+</body>
+</html>

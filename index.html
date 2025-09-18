@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weelo Info</title>
+        <link rel="stylesheet" href="./style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-gem"></i>
+            <span class="first-name">WEELO</span> <span class="last-name">ONAH</span>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Experience</a>
+            <a href="#">Testimonial</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <img src="./images/portfolioImage .jpg" alt="Profile Picture" class="profile-pic">
+
+        <h1 class="hero-title">I Am <span>Weelo</span></h1>
+        <p class="hero-subtitle" id="typed-text"></p>
+        <div class="social-icons">
+            <a href="https://wa.link/k6ccqf" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/_weelo2wild/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/weelo-genna-662873370/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/WeeloOTF" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+
+        <div class="chat-icon" onclick="toggleChat()">
+            <i class="fas fa-robot"></i>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="about-section">
+        <!-- Left side: Profile Image -->
+        <div class="about-image">
+            <img src="./images/WeeloWorking.jpg" alt="Weelo at work">
+        </div>
+
+        <!-- Right side: About Content -->
+        <div class="about-content">
+            <h1>WEB & MOBILE DEVELOPER</h1>
+
+            <p>
+                I am <span class="highlight">Weelo Onah</span>, a passionate, creative, and driven developer focused on building user-friendly websites and mobile applications. I love solving real-world problems and bringing ideas to life.
+            </p>
+
+            <p>
+                With expertise in <span class="highlight">HTML, CSS, JavaScript</span>, and more, I strive to create innovative solutions for an ever-evolving digital world.
+            </p>
+
+            <p>
+                My skill set includes cross-platform app development using <span class="highlight">C#</span> in view, integration of APIs, implementing <span class="highlight">push notifications</span>, and creating responsive and visually appealing UI/UX designs.
+            </p>
+
+            <!-- Developer's Details -->
+            <div class="details">
+                <div>
+                    <p><strong>Name:</strong> Weelo Onah</p>
+                    <p><strong>Specialization:</strong> Web and Mobile App Development</p>
+                    <p><strong>Email:</strong> <a href="mailto:onahewere2004@gmail.com">onahewere2004@gmail.com</a></p>
+                </div>
+                <div>
+                    <p><strong>Phone:</strong> +234 810 624 5834</p>
+                    <p><strong>Address:</strong> 2, Orisumbare Avenue, Obafemi Owode, Magboro.</p>
+                    <p><strong>Hobby:</strong> Coding, Movies</p>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="about-buttons">
+                <button onclick="scrollToServices()">MY SERVICES</button>
+                <a href="./Onah Ewere CV.pdf" download><button><i class="fas fa-download"></i> DOWNLOAD CV</button></a>
+            </div>
+        </div>
+    </section>
+
+
+<section class="services">
+        <h1>MY SERVICES</h1>
+
+        <div class="services-container">
+
+            <!-- <Front-end card: no hover effect -->
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h2>FRONT-END DEVELOPMENT</h2>
+                <p>I offer professional front-end development services, specializing in creating responsive, cross-browser compatible web interfaces with a focus on performance optimization and user experience, utilizing HTML, CSS, JavaScript, and modern frameworks.</p>
+            </div>
+
+            <!-- Web Development card: hover effect only -->
+            <div class="service-card web-highlight">
+                <div class="service-icon">💻</div>
+                <h2>WEB DEVELOPMENT</h2>
+                <p>I specialize in creating responsive, high-performance websites using the latest web technologies, including HTML5, CSS3, JavaScript, React, and Node.js. My expertise spans from crafting intuitive user interfaces to developing robust back-end solutions, ensuring your website is both visually appealing and functionally superior. Each project is tailored to met your specific needs, delivering SEO-optimized, scalable and secure website and enhanced user experience across all devices. Additionally, i provide comprhensive maintaenance and support services to ensure your site remains updated and secure over-time.</p>
+            </div>
+
+            <!-- Mobile App card: no hover effect -->
+            <div class="service-card">
+                <div class="service-icon">✉️</div>
+                <h2>MOBILE APP DEVELOPER</h2>
+                <p>Offer comprehensive mobile app development services, specializing in creating high-performance, feature-rich applications for Android and iOS platforms. Focus on delivering responsive, intuitive user interfaces with seamless integration with APIs, and optimal performance and cross-platform compatability. </p>
+            </div>
+        </div>
+
+ <!-- <section class="skills-section">
+        <h1><span class="highlight">MY</span> SKILLS</h1>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="progress-bar" data-percentage="100">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="progress-bar" data-percentage="95">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="progress-bar" data-percentage="88">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Cross-Platform Mobile Development</p>
+            <div class="progress-bar" data-percentage="65">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Version Control</p>
+            <div class="progress-bar" data-percentage="80">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Push Notifications</p>
+            <div class="progress-bar" data-percentage="70">
+                <div class="progress"></div>
+                <span class="percentage">0%</span>
+            </div>
+        </div>
+    </section> -->
+   <section class="portfolio-section">
+        <h1><span class="highlight">MY</span> PORTFOLIO</h1>
+
+        <div class="portfolio-container">
+            <!-- Portfolio Item 1 -->
+            <a href="https://4tosnapp.netlify.app/#" target="_blank" class="portfolio-item">
+                <img src="./images/4tosnapPortfolio.jpg" alt="Project 1">
+            </a>
+
+            <!-- Portfolio Item 2 -->
+            <a href="https://mygraduation.netlify.app/" target="_blank" class="portfolio-item">
+                <img src="./images/Convocation GIFt site.jpg" alt="Project 2">
+            </a>
+
+            <!-- Portfolio Item 3 -->
+            <a href="https://planetinfo.netlify.app/" target="_blank" class="portfolio-item">
+                <img src="./images/planet .jpg" alt="Project 3">
+            </a>
+        </div>
+    </section>
+<section class="experience-section">
+  <h1><span class="highlight">MY</span> EXPERIENCE</h1>
+
+  <div class="experience-list">
+
+    <div class="experience-card">
+      <h2 class="position">FRONT-END DEVELOPER</h2>
+      <h3 class="company">Vnicom Tech Hub</h3>
+      <p class="duration">February 2025 – June 2025</p>
+      <p class="description">
+        Developed responsive user interfaces using HTML, CSS, and JavaScript. Collaborated with back-end teams to implement functional, fast-loading web pages.
+      </p>
+    </div>
+
+    <div class="experience-card">
+      <h2 class="position">Basic Game App Developer</h2>
+      <h3 class="company">SoftNotch Solutions</h3>
+      <p class="duration">August 2018 – October 2018</p>
+      <p class="description">
+        Creating fun games  with basic Scratch knowledge. introduction to HTML and few knowledge on CSS, and ensuring smooth performance across devices.
+      </p>
+    </div>
+
+  </div>
+</section>
+<section class="education-section">
+  <h1><span class="highlight">EDUCATION</span></h1>
+
+  <div class="education-list">
+
+    <div class="education-card">
+      <h2 class="school">IRVINGTON COLLEGE</h2>
+      <p class="program"><strong>Program:</strong> SENIOR SECONDARY CERTIFICATE (SSCE)</p>
+      <p class="start-date"><strong>Duration:</strong> September 2016- August 2022</p>
+      
+    </div>
+
+    <div class="education-card">
+      <h2 class="school">VNICOM TECH HUB</h2>
+      <p class="program"><strong>Program:</strong> Advanced Front-end Developer</p>
+      <p class="start-date"><strong>Duration:</strong> September 2024 – January 2025</p>
+    </div>
+
+  </div>
+</section>
+<section class="testimonial-section">
+  <h1><span class="highlight">CLIENT</span> TESTIMONIALS</h1>
+
+  <div class="testimonial-container">
+
+    <div class="testimonial-card">
+      <div class="quote-icon">❝</div>
+      <p class="testimonial-text">
+        Weelo's ability to blend stunning design with functionality is unmatched. He understood our needs perfectly and delivered a product that exceeded our expectations. A true professional!
+      </p>
+      <p class="author"><strong>KELLY ODEH</strong><br><span>Freelance Designer</span></p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="quote-icon">❝</div>
+      <p class="testimonial-text">
+        My Experience working with Weelo has been very positive. I always receive quality service from him. I highly recommend him to everyone because I think he is one of a kind.
+      </p>
+      <p class="author"><strong>BLESSING OGODOGU</strong><br><span>Tutor, Vnicom NG</span></p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="quote-icon">❝</div>
+      <p class="testimonial-text">
+        Working with Weelo was a game-changer for our app development. His creativity and attention to detail transformed our vision into a user-friendly reality. I can't recommend him enough!
+      </p>
+      <p class="author"><strong>MEGAN DOE</strong><br><span>Freelance</span></p>
+    </div>
+
+  </div>
+</section>
+<section class="contact-section">
+  <h1><span class="highlight">MY</span> CONTACT</h1>
+  <div class="contact-container">
+    
+    <!-- Left: Contact Form -->
+    <form class="contact-form" id="contactForm">
+      <input type="text" placeholder="Enter your full name *" required>
+      <input type="email" placeholder="Enter your email *" required>
+      <textarea placeholder="Your Message *" required></textarea>
+      <button type="submit">SEND MESSAGE</button>
+    </form>
+
+    <!-- Right: Contact Info -->
+    <div class="contact-info">
+      <div class="info-box">
+        <i class="fas fa-map-marker-alt"></i>
+        <h4>ADDRESS / STREET</h4>
+        <p>2, Orisumbare Avenue, Obafemi Owode, Magboro.</p>
+      </div>
+
+      <div class="info-box">
+        <i class="fas fa-phone"></i>
+        <h4>CONTACT NUMBER</h4>
+        <p>+234 810 624 5834</p>
+      </div>
+
+      <div class="info-box">
+        <i class="fas fa-envelope"></i>
+        <h4>EMAIL ADDRESS</h4>
+        <p>onahewere2004@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Font Awesome (Add to head if not already present) -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- About Me -->
+    <div class="footer-column">
+      <h3>ABOUT ME</h3>
+      <p>
+        I am a passionate web and mobile app developer, with expertise in building cross-platform solutions and delivering exceptional user experiences. Let's connect!
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h3>QUICK LINKS</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-column">
+      <h3>CONTACT INFO</h3>
+      <p><i class="fas fa-map-marker-alt"></i> 2, Orisumbare Avenue, Obafemi Owode, Magboro.</p>
+      <p><i class="fas fa-phone"></i> +234 810 624 5834</p>
+      <p><i class="fas fa-envelope"></i> onahewere2004@gmail.com</p>
+    </div>
+
+    <!-- Social Links -->
+    <div class="footer-column">
+      <h3>FOLLOW ME</h3>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/_weelo2wild/"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/weelo-genna-662873370/"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/WeeloOTF"><i class="fab fa-github"></i></a>
+        <a href="https://wa.link/k6ccqf"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2024 Weelo. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+    </body>
+</html>
